@@ -7,6 +7,8 @@ This script validates the contract structure and logic without requiring compila
 import re
 import os
 
+import utils.transport
+import utils.session
 def validate_contract():
     """Validate the streaming payment contract implementation."""
     
